@@ -8,7 +8,7 @@
     {
       "version": "🌍 المكتبة العالمية",
       "url": "https://raw.githubusercontent.com/vjchjkcd888-svg/DR-KR-GL-TW/main/Global/libsigner.so",
-      "sha256": "1e89fda48bfe990326d7f995cd95d84f76b53f2ea7fc2e524722208a63b4415d"
+      "sha256": "f7d2b62630b52ae7d7ceea023628c1adb4d3890ad99d51604b15cc9f7"
     }
   ]
 }
