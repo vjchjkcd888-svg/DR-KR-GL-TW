@@ -3,7 +3,7 @@
     {
       "version": "🇰🇷 المكتبة الكورية",
       "url": "https://raw.githubusercontent.com/vjchjkcd888-svg/DR-KR-GL-TW/main/Korean/libsigner.so",
-      "sha256": "f7d2b62630b52ae7d7ceea023628c1adb4d3890ad99d51604b15cc9f7"
+      "sha256": ""
     },
     {
       "version": "🌍 المكتبة العالمية",
