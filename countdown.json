@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "id": "1",
+  "title": "رسالة من المـالـك",
+  "message": "رسال صور جلد لتحديث مفتاح",
+  "footer": "",
+  "seconds": 10,
+  "show_once": false,
+  "accent": "#E01B24",
+  "image_url": ""
+}
