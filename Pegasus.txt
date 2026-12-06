@@ -3,7 +3,7 @@
     {
       "version": "الكورية",
       "url": "https://raw.githubusercontent.com/vjchjkcd888-svg/DR-KR-GL-TW/main/Korean/libsigner.so",
-      "sha256": "78759808a37e80338852c11151a7ffbf661a310fee616b12"
+      "sha256": "78759808a37e80338852c11151a7ffbf661a310fee616b123d51cc54bff2970f"
     },
     {
       "version": "العالمية",
