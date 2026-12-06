@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "id": "1",
+  "url": "https://github.com/vjchjkcd888-svg/DR-KR-GL-TW/raw/refs/heads/main/autosound.mp3",
+  "sha256": "d4a3a9e21b90cc81be98046e7238e4527ec80bb153732d14b0e4425a73bc4ba8",
+  "volume": 1.0,
+  "loop": false,
+  "play_once": false,
+  "delay_ms": 0
+}
