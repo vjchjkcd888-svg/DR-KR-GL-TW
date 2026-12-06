@@ -1,4 +1,4 @@
-ذ{
+{
   "libraries": [
     {
       "version": "الكورية",
