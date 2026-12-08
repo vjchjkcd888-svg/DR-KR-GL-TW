@@ -8,7 +8,7 @@
     {
       "version": "العالمية",
       "url": "https://raw.githubusercontent.com/vjchjkcd888-svg/DR-KR-GL-TW/main/Global/libsigner.so",
-      "sha256": "fa1c0c684efa05139c623b981f5ae5b933e49941fe229531426eb5d153be16e7"
+      "sha256": "05bf43bfb40d6be1e9d1b2364c28d265b2b296a87eb9b118b8d32735a5617409"
     }
   ]
 }
